@@ -4,3 +4,16 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L1,s04f05,15042,Car,An,An,2,E3,chinh,co,T,"Xe xa 34.3m co l=3.68m, w=1.62m duoi nguong Bang 4.3 Car [3.8;5.3]x[1.7;2.1]m; chinh l=3.82m, w=1.72m",khong
 2,L1,s04f05,15051,Car,An,An,3,E3,chinh,co,T,"Xe xa 40.3m co l=3.66m, w=1.56m duoi nguong Bang 4.3 Car; K1 bo lot, K2 chinh l=3.82m, w=1.72m",khong
 2,L1,s02f06,15002,Car,An,An,3,E3,chinh,co,PL,Xe xa 36.6m co l=3.79m sat duoi nguong toi thieu Car 3.80m; K2 chinh l=3.82m,khong
+2,L2,s01f01,6250,Car,Phong,Phong,2,E1,chinh,co,T,Cong QC R_YAW_PCA gan co: Huong yaw lech >30 do so voi truc cum diem PCA (359 -> 330 do); da xoay lai,co
+2,L2,s01f17,6287,Car,Phong,Phong,2,E3,chinh,co,T,"Kich thuoc ngoai khoang Bang 4.3 (l=3.78->3.82m, w=1.67->1.72m); da siet theo guideline v1",khong
+2,L2,s01f01,6243,Car,Phong,Phong,3,E2,chinh,co,T,Day hop lech +0.13m so voi ground_z=-2.10m; da tinh chinh z=-1.36m,khong
+2,L2,s02f15,6298,Car,Phong,Phong,3,E3,chinh,co,PL,Kich thuoc ngoai khoang Bang 4.3 (w=1.69->1.72m); da siet theo guideline v1,khong
+2,L3,s02f08,5746,Car,VietAnh,VietAnh,2,E3,chinh,co,T,Kich thuoc ngoai khoang Bang 4.3 (w=1.67->1.72m); da siet theo guideline v1,khong
+2,L3,s02f08,5734,Car,VietAnh,VietAnh,3,E2,chinh,co,T,Day hop lech +0.12m so voi ground_z=-1.89m; da tinh chinh z=-1.14m,khong
+2,L3,s02f08,5749,Car,VietAnh,VietAnh,3,E3,chinh,co,PL,Kich thuoc ngoai khoang Bang 4.3 (w=1.69->1.72m); da siet theo guideline v1,khong
+2,L4,s01f40,3356,Car,DuyAnh,DuyAnh,2,E3,chinh,co,T,Kich thuoc ngoai khoang Bang 4.3 (l=3.73->3.82m); da siet theo guideline v1,khong
+2,L4,s01f40,3390,Car,DuyAnh,DuyAnh,2,E7,chinh,co,T,Cong QC R_CENTER_OFFSET gan co: Tam hop lech 0.05m so voi cum diem noi; da dich tam hop,co
+2,L4,s02f14,3404,Car,DuyAnh,DuyAnh,2,E7,chinh,co,T,Cong QC R_CENTER_OFFSET gan co: Tam hop lech 0.06m so voi cum diem noi; da dich tam hop,co
+2,L4,s03f34,3423,Car,DuyAnh,DuyAnh,2,E1,chinh,co,T,Cong QC R_YAW_PCA gan co: Huong yaw lech >30 do so voi truc cum diem PCA (159 -> 70 do); da xoay lai,co
+2,L4,s01f40,3359,Car,DuyAnh,DuyAnh,3,E2,chinh,co,T,Day hop lech +0.14m so voi ground_z=-2.06m; da tinh chinh z=-1.21m,khong
+2,L4,s01f40,3383,Car,DuyAnh,DuyAnh,3,E3,chinh,co,PL,"Kich thuoc ngoai khoang Bang 4.3 (l=3.74->3.82m, w=1.64->1.72m); da siet theo guideline v1",khong

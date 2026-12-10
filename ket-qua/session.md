@@ -34,4 +34,4 @@
   - L2: T = Phong, K1 = DuyAnh, K2 = VietAnh
   - L3: T = VietAnh, K1 = An, K2 = DuyAnh
   - L4: T = DuyAnh, K1 = Phong, K2 = An
-- Mốc commit khóa bản v1 (r2_L*_K2.csv) trước QC 5: [ĐIỀN_COMMIT_HASH]
+- Mốc khóa bản v1 (r2_L1..L4_K2.csv, tổng 426 hộp) trước QC 5 - SHA256: 0d676a2371968d37105fcc0fff0f6d894cd4c1324615eab045669afb0ec5852c

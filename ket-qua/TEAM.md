@@ -23,7 +23,7 @@ Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở v
 
 | Thành viên | Một việc đã làm (vòng 1) | Một thay đổi sẽ thử ở vòng 2 |
 | --- | --- | --- |
-| An | Gán và tự kiểm L1 (từ 174 còn 79 hộp), viết checks.py 8 luật (recall vòng 1 đạt 71,4% trên L1) | Chạy cổng QC checks.py trước khi lưu và rà lại kích thước Bảng 4.3, thuộc tính occluded cho mọi xe |
-| Phong | (điền sau vòng 1) | (điền sau vòng 1) |
-| VietAnh | Gán và sửa L3 ở lượt T trên task #41 (từ 187 pre-label còn 102 hộp, cờ checks.py giảm từ 152 xuống 63); viết gom_audit.py để gom nhật ký và sinh bảng cho member_report | Sửa hết frame s04f01 (còn 13/14 cờ), hạ đáy sát ground_z cho các hộp E2 và bật occluded cho xe bị che (E8) trước khi chuyển lượt |
-| DuyAnh | (điền sau vòng 1) | (điền sau vòng 1) |
+| An | Gán và tự kiểm L1 (từ 174 còn 79 hộp), viết checks.py 8 luật (recall vòng 1 toàn nhóm 84,3%) | Chạy cổng QC checks.py trước khi lưu và rà lại kích thước Bảng 4.3, thuộc tính occluded cho mọi xe |
+| Phong | Viết guideline v0, gán và kiểm L2 trên task #45 (181 còn 91 hộp), lập cr_form.csv và guideline v1 | Rà toàn bộ xe xa có kích thước ngắn hơn ngưỡng Bảng 4.3 (E3) và kiểm cờ R_OCCLUDED trước khi chuyền |
+| VietAnh | Gán và kiểm L3 trên task #41 (187 còn 93 hộp), viết gom_audit.py và tổng hợp member_report v0, v1 | Sửa hết frame s04f01, hạ đáy sát ground_z cho các hộp E2 và bật occluded cho xe bị che (E8) trước khi chuyền |
+| DuyAnh | Gán và kiểm L4 trên task #36 (191 còn 163 hộp), thực hiện bốc mẫu QC 5 và tổng hợp quyết định lô | Căn lại tâm hộp theo cụm điểm nổi ở view Top để giảm lỗi E7 và chạy R_CENTER_OFFSET trước khi lưu |

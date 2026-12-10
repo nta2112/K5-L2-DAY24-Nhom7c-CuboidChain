@@ -4,9 +4,84 @@
       "tac_gia": "An",
       "ma_loi": "E3",
       "so_loi": 2
+    },
+    {
+      "tac_gia": "DuyAnh",
+      "ma_loi": "E1",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "DuyAnh",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "DuyAnh",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "DuyAnh",
+      "ma_loi": "E7",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "Phong",
+      "ma_loi": "E1",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Phong",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Phong",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "VietAnh",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "VietAnh",
+      "ma_loi": "E3",
+      "so_loi": 1
     }
   ],
   "loi_con_ton_sau_k1": [
+    {
+      "k1": "An",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "An",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "DuyAnh",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "DuyAnh",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "Phong",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "Phong",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
     {
       "k1": "VietAnh",
       "ma_loi": "E3",

@@ -13,3 +13,123 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s03f43,15019,Car,An,An,3,E8,nhe,co,PL,"Vung trong doc than 1.51/4.31m (>35% bi che khuat, 35 diem); bat occluded=1"
 1,L1,s04f37,15089,Car,An,An,3,E8,nhe,co,PL,"Vung trong 2.01/3.76m va gv=1.51m (>50% bi che khuat, 58 diem); bat occluded=1"
 1,L1,s03f43,15021,Car,An,An,3,E3,chinh,co,PL,Chieu rong w=1.56m duoi nguong toi thieu Car 1.70m; chinh w=1.72m
+1,L2,s01f07,6272,Car,Phong,Phong,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L2,s03f47,6311,Car,Phong,Phong,2,E1,chinh,co,T,Huong yaw lech >30 do so voi truc cum diem PCA (272 -> 302 do); da xoay lai
+1,L2,s01f01,6252,Car,Phong,Phong,2,E3,chinh,co,T,"Kich thuoc ngoai khoang Bang 4.3 (l=3.57->3.82m, w=1.59->1.72m); da siet theo guideline v1"
+1,L2,s01f01,6257,Car,Phong,Phong,2,E3,chinh,co,T,Kich thuoc ngoai khoang Bang 4.3 (l=3.76->3.82m); da siet theo guideline v1
+1,L2,s01f07,6268,Car,Phong,Phong,2,E3,chinh,co,T,Kich thuoc ngoai khoang Bang 4.3 (h=1.37->1.42m); da siet theo guideline v1
+1,L2,s01f17,6282,Car,Phong,Phong,3,E3,chinh,co,PL,"Kich thuoc ngoai khoang Bang 4.3 (l=3.65->3.82m, w=1.69->1.72m, h=1.39->1.42m); da siet theo guideline v1"
+1,L2,s01f17,6284,Car,Phong,Phong,3,E3,chinh,co,PL,Kich thuoc ngoai khoang Bang 4.3 (w=1.65->1.72m); da siet theo guideline v1
+1,L2,s05f14,6318,Car,Phong,Phong,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s02f08,5736,Car,VietAnh,VietAnh,2,E2,chinh,co,T,Day hop lech +0.36m so voi ground_z=-1.85m; da ha z=-1.05m
+1,L3,s02f08,5741,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s02f08,5745,Car,VietAnh,VietAnh,2,E1,chinh,co,T,Huong yaw lech >30 do so voi truc cum diem PCA (149 -> 73 do); da xoay lai
+1,L3,s02f08,5746,Car,VietAnh,VietAnh,2,E2,chinh,co,PL,Day hop lech +0.30m so voi ground_z=-1.88m; da ha z=-1.14m
+1,L3,s02f08,5752,Cyclist,VietAnh,VietAnh,2,E2,chinh,co,PL,Day hop lech +0.37m so voi ground_z=-1.78m; da ha z=-0.94m
+1,L3,s02f08,5754,Car,VietAnh,VietAnh,2,E6,chinh,co,T,Hop tu bat xe ego o khoang cach 0.4m; da xoa hop ma
+1,L3,s02f08,5755,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s02f08,5760,Car,VietAnh,VietAnh,2,E6,chinh,co,T,Hop chi chua diem mat duong (R_GROUND_GHOST); da xoa hop ma
+1,L3,s02f47,5762,Car,VietAnh,VietAnh,2,E2,chinh,co,T,Day hop lech +0.38m so voi ground_z=-2.21m; da ha z=-1.47m
+1,L3,s02f47,5766,Pedestrian,VietAnh,VietAnh,2,E2,chinh,co,T,Day hop lech +0.68m so voi ground_z=-1.83m; da ha z=-0.94m
+1,L3,s02f47,5767,Cyclist,VietAnh,VietAnh,2,E2,chinh,co,PL,Day hop lech +0.57m so voi ground_z=-2.17m; da ha z=-1.24m
+1,L3,s02f47,5776,Car,VietAnh,VietAnh,2,E7,chinh,co,T,Tam hop lech 0.74m so voi cum diem noi; da dich tam hop
+1,L3,s02f47,5778,Car,VietAnh,VietAnh,2,E1,chinh,co,T,Huong yaw lech >30 do so voi truc cum diem PCA (8 -> 318 do); da xoay lai
+1,L3,s02f47,5779,Car,VietAnh,VietAnh,2,E2,chinh,co,PL,Day hop lech +1.70m so voi ground_z=-2.37m; da ha z=-1.61m
+1,L3,s02f47,5780,Car,VietAnh,VietAnh,2,E2,chinh,co,T,Day hop lech +0.73m so voi ground_z=-1.93m; da ha z=-1.17m
+1,L3,s02f47,5780,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s02f47,5793,Car,VietAnh,VietAnh,2,E2,chinh,co,T,Day hop lech +1.03m so voi ground_z=-2.07m; da ha z=-1.29m
+1,L3,s02f47,5793,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s02f47,5800,Cyclist,VietAnh,VietAnh,2,E2,chinh,co,PL,Day hop lech +0.63m so voi ground_z=-2.07m; da ha z=-1.18m
+1,L3,s03f05,5814,Car,VietAnh,VietAnh,2,E2,chinh,co,PL,Day hop lech -0.33m so voi ground_z=-1.68m; da ha z=-0.95m
+1,L3,s03f05,5816,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s03f05,5817,Car,VietAnh,VietAnh,2,E2,chinh,co,T,Day hop lech +0.31m so voi ground_z=-1.86m; da ha z=-1.01m
+1,L3,s03f05,5822,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s03f05,5823,Car,VietAnh,VietAnh,2,E6,chinh,co,T,Hop tu bat xe ego o khoang cach 0.6m; da xoa hop ma
+1,L3,s03f57,5837,Car,VietAnh,VietAnh,2,E6,chinh,co,T,Hop tu bat xe ego o khoang cach 0.6m; da xoa hop ma
+1,L3,s03f57,5845,Car,VietAnh,VietAnh,2,E6,chinh,co,T,Hop co 1 diem LiDAR (<5 diem); da xoa hop ma
+1,L3,s04f01,5869,Car,VietAnh,VietAnh,2,E2,chinh,co,T,Day hop lech +0.39m so voi ground_z=-1.78m; da ha z=-1.03m
+1,L3,s04f01,5872,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s04f01,5874,Car,VietAnh,VietAnh,2,E2,chinh,co,PL,Day hop lech +0.31m so voi ground_z=-2.22m; da ha z=-1.44m
+1,L3,s04f01,5878,Car,VietAnh,VietAnh,2,E2,chinh,co,PL,Day hop lech +0.35m so voi ground_z=-1.67m; da ha z=-0.95m
+1,L3,s04f01,5879,Car,VietAnh,VietAnh,2,E2,chinh,co,T,Day hop lech +0.46m so voi ground_z=-1.27m; da ha z=-0.46m
+1,L3,s04f01,5880,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s04f01,5883,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s04f01,5884,Car,VietAnh,VietAnh,2,E3,chinh,co,T,Kich thuoc vuot Bang 4.3 +/-15% (l=2.21->3.82m); da chinh lai
+1,L3,s04f01,5887,Car,VietAnh,VietAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s04f01,5888,Car,VietAnh,VietAnh,2,E6,chinh,co,T,Hop tu bat xe ego o khoang cach 1.5m; da xoa hop ma
+1,L3,s04f01,5889,Cyclist,VietAnh,VietAnh,2,E2,chinh,co,T,Day hop lech +0.60m so voi ground_z=-1.44m; da ha z=-0.54m
+1,L3,s05f38,5893,Car,VietAnh,VietAnh,2,E2,chinh,co,PL,Day hop lech -0.46m so voi ground_z=-1.43m; da ha z=-0.70m
+1,L3,s05f38,5904,Car,VietAnh,VietAnh,2,E6,chinh,co,T,Hop tu bat xe ego o khoang cach 0.5m; da xoa hop ma
+1,L3,s02f08,5736,Car,VietAnh,VietAnh,3,E3,chinh,co,PL,Kich thuoc ngoai khoang Bang 4.3 (l=3.46->3.82m); da siet theo guideline v1
+1,L3,s02f08,5742,Car,VietAnh,VietAnh,3,E3,chinh,co,PL,Kich thuoc ngoai khoang Bang 4.3 (w=1.65->1.72m); da siet theo guideline v1
+1,L3,s02f08,5745,Car,VietAnh,VietAnh,3,E6,chinh,co,T,Hop co 0 diem LiDAR (<5 diem); da xoa hop ma
+1,L3,s02f08,5747,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s02f08,5748,Cyclist,VietAnh,VietAnh,3,E2,chinh,co,T,Day hop lech +0.84m so voi ground_z=-1.81m; da ha z=-0.93m
+1,L3,s02f08,5757,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s02f47,5764,Car,VietAnh,VietAnh,3,E2,chinh,co,T,Day hop lech +0.35m so voi ground_z=-2.30m; da ha z=-1.56m
+1,L3,s02f47,5776,Car,VietAnh,VietAnh,3,E7,chinh,co,T,Tam hop lech 0.63m so voi cum diem noi; da dich tam hop
+1,L3,s02f47,5776,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s02f47,5778,Car,VietAnh,VietAnh,3,E2,chinh,co,T,Day hop lech +1.29m so voi ground_z=-3.16m; da ha z=-2.37m
+1,L3,s02f47,5779,Car,VietAnh,VietAnh,3,E6,chinh,co,T,Hop co 4 diem LiDAR (<5 diem); da xoa hop ma
+1,L3,s02f47,5780,Car,VietAnh,VietAnh,3,E1,chinh,co,T,Huong yaw lech >30 do so voi truc cum diem PCA (270 -> 358 do); da xoay lai
+1,L3,s02f47,5783,Car,VietAnh,VietAnh,3,E2,chinh,co,T,Day hop lech -0.37m so voi ground_z=-2.16m; da ha z=-1.43m
+1,L3,s02f47,5783,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s03f05,5809,Car,VietAnh,VietAnh,3,E2,chinh,co,T,Day hop lech +0.36m so voi ground_z=-1.97m; da ha z=-1.18m
+1,L3,s03f05,5814,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s03f05,5818,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s03f05,5820,Car,VietAnh,VietAnh,3,E2,chinh,co,T,Day hop lech -0.47m so voi ground_z=-2.02m; da ha z=-1.21m
+1,L3,s03f57,5848,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s04f01,5874,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s04f01,5877,Car,VietAnh,VietAnh,3,E2,chinh,co,T,Day hop lech +0.41m so voi ground_z=-1.84m; da ha z=-1.09m
+1,L3,s04f01,5881,Car,VietAnh,VietAnh,3,E2,chinh,co,T,Day hop lech +0.40m so voi ground_z=-1.94m; da ha z=-1.19m
+1,L3,s04f01,5882,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s04f01,5884,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L3,s05f38,5900,Car,VietAnh,VietAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s01f40,3359,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s01f40,3361,Car,DuyAnh,DuyAnh,2,E7,chinh,co,T,Tam hop lech 1.05m so voi cum diem noi; da dich tam hop
+1,L4,s01f40,3366,Cyclist,DuyAnh,DuyAnh,2,E2,chinh,co,T,Day hop lech -0.93m so voi ground_z=-1.49m; da ha z=-0.58m
+1,L4,s01f40,3371,Car,DuyAnh,DuyAnh,2,E7,chinh,co,T,Tam hop lech 0.56m so voi cum diem noi; da dich tam hop
+1,L4,s01f40,3383,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s01f40,3384,Car,DuyAnh,DuyAnh,2,E2,chinh,co,PL,Day hop lech +0.38m so voi ground_z=-1.71m; da ha z=-0.99m
+1,L4,s01f40,3385,Car,DuyAnh,DuyAnh,2,E1,chinh,co,T,Huong yaw lech >30 do so voi truc cum diem PCA (355 -> 85 do); da xoay lai
+1,L4,s01f40,3385,Car,DuyAnh,DuyAnh,2,E7,chinh,co,T,Tam hop lech 1.23m so voi cum diem noi; da dich tam hop
+1,L4,s01f40,3390,Car,DuyAnh,DuyAnh,2,E7,chinh,co,T,Tam hop lech 0.09m so voi cum diem noi; da dich tam hop
+1,L4,s01f40,3391,Car,DuyAnh,DuyAnh,2,E2,chinh,co,PL,Day hop lech +0.75m so voi ground_z=-1.10m; da ha z=-0.26m
+1,L4,s01f40,3391,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s02f14,3404,Car,DuyAnh,DuyAnh,2,E1,chinh,co,T,Huong yaw lech >30 do so voi truc cum diem PCA (253 -> 214 do); da xoay lai
+1,L4,s02f14,3404,Car,DuyAnh,DuyAnh,2,E7,chinh,co,T,Tam hop lech 0.51m so voi cum diem noi; da dich tam hop
+1,L4,s02f14,3414,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3422,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3425,Car,DuyAnh,DuyAnh,2,E6,chinh,co,T,Hop co 0 diem LiDAR (<5 diem); da xoa hop ma
+1,L4,s03f34,3426,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3429,Car,DuyAnh,DuyAnh,2,E2,chinh,co,T,Day hop lech +0.31m so voi ground_z=-1.20m; da ha z=-0.25m
+1,L4,s03f34,3431,Car,DuyAnh,DuyAnh,2,E3,chinh,co,T,Kich thuoc vuot Bang 4.3 +/-15% (l=3.16->3.82m); da chinh lai
+1,L4,s03f34,3431,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3433,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3438,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s04f02,3472,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s04f02,3477,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s04f02,3484,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s05f13,3508,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s05f32,3532,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s05f32,3533,Car,DuyAnh,DuyAnh,2,E6,chinh,co,T,Hop co 1 diem LiDAR (<5 diem); da xoa hop ma
+1,L4,s05f32,3542,Car,DuyAnh,DuyAnh,2,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s01f40,3363,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s01f40,3367,Pedestrian,DuyAnh,DuyAnh,3,E3,chinh,co,PL,Kich thuoc ngoai khoang Bang 4.3 (l=1.00->0.88m); da siet theo guideline v1
+1,L4,s01f40,3381,Car,DuyAnh,DuyAnh,3,E3,chinh,co,PL,Kich thuoc ngoai khoang Bang 4.3 (w=1.64->1.72m); da siet theo guideline v1
+1,L4,s01f40,3386,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s01f40,3388,Cyclist,DuyAnh,DuyAnh,3,E2,chinh,co,T,Day hop lech -0.58m so voi ground_z=-1.27m; da ha z=-0.45m
+1,L4,s01f40,3390,Car,DuyAnh,DuyAnh,3,E7,chinh,co,T,Tam hop lech 0.06m so voi cum diem noi; da dich tam hop
+1,L4,s02f14,3404,Car,DuyAnh,DuyAnh,3,E7,chinh,co,T,Tam hop lech 0.15m so voi cum diem noi; da dich tam hop
+1,L4,s02f14,3405,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s02f14,3417,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3423,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3428,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3432,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3437,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s03f34,3450,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s04f02,3476,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s04f02,3480,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s05f13,3505,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s05f32,3524,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1
+1,L4,s05f32,3539,Car,DuyAnh,DuyAnh,3,E8,nhe,co,PL,Xe bi che khuat lon tren LiDAR (vuot nguong R_OCCLUDED) nhung occluded=0; da bat occluded=1

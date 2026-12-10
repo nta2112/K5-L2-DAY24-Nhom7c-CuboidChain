@@ -1,48 +1,51 @@
-# Báo cáo điểm yếu v0 · Nhom7c
+# Báo cáo điểm yếu v0 - Nhom7c
 
 - Người soạn: VietAnh (Audit Lead)
-- Nguồn: `audit_log_r1.csv` (14 dòng, 14 lỗi tìm thấy sau lượt 3), lịch `schedule.csv`, `script_report.md`
-- Bảng sinh bằng: `python ket-qua/gom_audit.py report ket-qua/audit_log_r1.csv --schedule ket-qua/schedule.csv --snapshots ket-qua/snapshots --round 1` (cách đếm giống `scripts/audit_report.py`, đối chiếu với `audit_report_r1.json`)
-- **Phạm vi hiện tại:** nhật ký mới có dòng của **L1**. L2, L3, L4 chưa có dòng audit nên các ô của Phong (tác giả L2), VietAnh (tác giả L3) và DuyAnh (tác giả L4) đang bằng 0 **do chưa ghi**, không phải do không có lỗi. Gộp thêm nhật ký thì chạy lại lệnh trên để cập nhật.
+- Nguồn: ket-qua/audit_log_r1.csv (134 dòng, 134 lỗi tìm thấy sau lượt 3; L1 = 14, L2 = 8, L3 = 64, L4 = 48), ket-qua/schedule.csv, ket-qua/script_report.md
+- Đối chiếu công cụ: scripts/audit_report.py (ket-qua/audit_report_r1.json) và ket-qua/gom_audit.py.
 
-## Bảng 1 · Mã lỗi × tác giả (`nguon_loi = T`)
+## Bảng 1 - Mã lỗi x tác giả (nguon_loi = T)
 
-| Tác giả | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng | Số hộp `r1_*_T` | Lỗi / 10 hộp |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Tác giả | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng | Số hộp r1_*_T | Lỗi / 10 hộp |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | An (L1) | 0 | 1 | 2 | 1 | 0 | 0 | 1 | 0 | 5 | 79 | 0,63 |
-| Phong (L2) | – | – | – | – | – | – | – | – | chưa có audit | 91 | – |
-| VietAnh (L3) | – | – | – | – | – | – | – | – | chưa có audit | chưa có snapshot | – |
-| DuyAnh (L4) | – | – | – | – | – | – | – | – | chưa có audit | chưa có snapshot | – |
+| Phong (L2) | 1 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 4 | 91 | 0,44 |
+| VietAnh (L3) | 3 | 17 | 1 | 0 | 0 | 9 | 1 | 0 | 31 | 102 | 3,04 |
+| DuyAnh (L4) | 2 | 3 | 1 | 0 | 0 | 2 | 5 | 0 | 13 | 165 | 0,79 |
+| Tổng nhóm | 6 | 21 | 7 | 1 | 0 | 11 | 7 | 0 | 53 | 437 | 1,21 |
 
-Các lỗi còn lại trong 14 dòng của L1 có `nguon_loi = PL` (9 dòng: E8 = 7, E3 = 2). Đây là lỗi pre-label mà tác giả chưa sửa ở lượt 1, nên không tính vào Bảng 1.
+Các lỗi còn lại (81/134 dòng) có nguon_loi = PL (E8 = 59, E2 = 11, E3 = 8, E7 = 3), là lỗi tồn từ pre-label mà tác giả chưa sửa hết ở lượt 1.
 
-## Bảng 2 · Lỗi bị bỏ lọt × người kiểm (K1 bỏ, K2 mới bắt)
+## Bảng 2 - Lỗi bị bỏ lọt x người kiểm (K1 bỏ, K2 mới bắt)
 
-| Người kiểm (K1) | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng bỏ lọt | Gây thêm (`nguon_loi = K1`) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Người kiểm K1 (theo lịch) | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng bỏ lọt | Gây thêm (nguon_loi = K1) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Phong (K1 của L1) | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 4 | 7 | 0 |
-| VietAnh (K1 của L2) | – | – | – | – | – | – | – | – | chưa có audit L2 | – |
-| DuyAnh (K1 của L3) | – | – | – | – | – | – | – | – | chưa có audit L3 | – |
-| An (K1 của L4) | – | – | – | – | – | – | – | – | chưa có audit L4 | – |
+| VietAnh (K1 của L2) | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 3 | 0 |
+| DuyAnh (K1 của L3) | 1 | 8 | 2 | 0 | 0 | 2 | 1 | 11 | 25 | 0 |
+| An (K1 của L4) | 0 | 1 | 2 | 0 | 0 | 0 | 2 | 14 | 19 | 0 |
+| Tổng nhóm | 1 | 9 | 8 | 0 | 0 | 2 | 4 | 30 | 54 | 0 |
 
-> **Lưu ý về dữ liệu L1:** theo lịch, K1 của L1 là Phong, nhưng 7/7 dòng lượt 2 và 7/7 dòng lượt 3 trong nhật ký L1 ghi `nguoi_kiem = An` (ghi chú "tự kiểm theo phê duyệt GV"). Bảng 2 gán số bỏ lọt theo lịch nên dòng của Phong có thể không phản ánh đúng người đã kiểm. Nhóm cần xác nhận, rồi sửa cột `nguoi_kiem` hoặc ghi rõ ngoại lệ trong `session.md`.
+Ghi chú vận hành online: Nhóm làm trực tuyến và được giảng viên chấp thuận cho từng thành viên tự kiểm đủ 2 lượt K1 và K2 trên phần việc của mình. Bảng 2 vẫn tổng hợp theo ánh xạ K1 của schedule.csv (giống scripts/audit_report.py) và đã ghi rõ ngoại lệ này trong ket-qua/session.md.
 
-## Mỗi người một điểm yếu, một hành động
+## Mỗi người một điểm yếu, một hành động (chốt trước Vòng 2)
 
-| Thành viên | Điểm yếu (có số) | Hành động đo được ở vòng 2 | Chỉ số kiểm tra |
+| Thành viên | Điểm yếu (có số liệu Vòng 1) | Hành động đo được ở Vòng 2 | Chỉ số và mục tiêu kiểm tra Vòng 2 |
 | --- | --- | --- | --- |
-| An | E3 chiếm 2/5 lỗi tác giả ở L1 (0,63 lỗi / 10 hộp). Thêm 2 ca E3 do pre-label để lọt ở xe xa (#15047, #15021) | Đối chiếu `l, w, h` với Bảng 4.3 và chạy `checks.py` (R_SIZE) trước khi lưu mọi hộp | Số E3 nguồn T của An trên 10 hộp ở vòng 2 giảm ≥ 50% (từ 0,25 xuống ≤ 0,13) |
-| Phong | Với vai K1 của L1: K2 còn tìm ra 7 lỗi, trong đó E8 = 4/7 (cần xác nhận lại, xem lưu ý ở Bảng 2) | Rà cờ `occluded` cho mọi xe bằng ảnh camera, chạy R_OCCLUDED trước khi chuyền | Số lỗi E8 bỏ lọt khi Phong làm K1 vòng 2 (L4) bằng 0 |
-| VietAnh | *(điền sau khi có audit L3 và L2, phải có số)* | | |
-| DuyAnh | *(điền sau khi có audit L4 và L3, phải có số)* | | |
+| An | Lỗi tác giả 0,63 lỗi/10 hộp (5/79 hộp), trong đó E3 chiếm 2/5 lỗi và còn 2 ca E3 xe xa từ pre-label | Đối chiếu l, w, h theo chuẩn Bảng 4.3 và chạy checks.py (R_SIZE, R_OCCLUDED) trước khi lưu | Lỗi nguồn T của An trên 10 hộp giảm >= 50% (từ 0,63 xuống <= 0,32) |
+| Phong | E3 chiếm 3/4 lỗi tác giả ở L2 (0,33 lỗi E3/10 hộp, tổng 0,44 lỗi/10 hộp) | Rà toàn bộ hộp Car có chiều ngắn hơn ngưỡng Bảng 4.3 (l < 3,80 m, w < 1,70 m) ở xe xa > 25 m | Số lỗi E3 nguồn T của Phong trên 10 hộp giảm >= 50% (từ 0,33 xuống <= 0,16) |
+| VietAnh | Lỗi tác giả 3,04 lỗi/10 hộp (31/102 hộp), nổi bật nhất là E2 (17/31 ca) và E6 (9/31 ca) ở s04f01 | Kiểm view Side hạ đáy sát ground_z và chạy checks.py (R_DAY, R_PTS) trước khi chuyền | Lỗi nguồn T của VietAnh trên 10 hộp giảm >= 75% (từ 3,04 xuống <= 0,76) |
+| DuyAnh | Lỗi tác giả 0,79 lỗi/10 hộp (13/165 hộp), nhiều nhất là E7 lệch tâm (5/13 ca) và E2 (3/13 ca) | Căn tâm hộp theo cụm điểm nổi ở view Top và chạy R_CENTER_OFFSET, R_DAY trước khi lưu | Lỗi nguồn T của DuyAnh trên 10 hộp giảm >= 50% (từ 0,79 xuống <= 0,39) |
 
-## Lỗi lặp lại cả nhóm → đề xuất đổi quy tắc đã gửi
+## Lỗi lặp lại cả nhóm và đề xuất đổi quy tắc đã gửi
 
-| Mã lỗi | Số lần (vòng 1) | Quy tắc gây ra | Mã đề xuất đổi quy tắc |
-| --- | --- | --- | --- |
-| E8 | 7/14 (toàn bộ từ pre-label, 4 lỗi K1 bỏ lọt) | `[R-N7C-01]` ngưỡng che khuất 15–20% khó đo bằng mắt | *(Phong điền mã ĐX)* |
-| E3 | 4/14 (2 do T, 2 do PL; tập trung ở xe xa > 30 m) | `[R-N7C-04]` kích thước Bảng 4.3 ± 15% | *(Phong điền mã ĐX)* |
+| Mã lỗi | Số lần Vòng 1 | Quy tắc liên quan | Mã đề xuất trong cr_form.csv |
+| --- | ---: | --- | --- |
+| E8 | 59/134 (44,0%) | R-N7C-01 (ngưỡng che khuất khó ước lượng bằng mắt) | DX-01 (da_duyet) |
+| E2 | 32/134 (23,9%) | R-N7C-04 (đáy chạm mặt đường <= 0,30 m) | DX-02 (da_duyet) |
+| E3 | 15/134 (11,2%) | R-N7C-04 (kích thước chuẩn Bảng 4.3 ở xe xa) | DX-03 (da_duyet) |
+| E6 | 11/134 (8,2%) | R-N7C-02 (lọc hộp ma ego và lùm cây từ pre-label) | DX-04 (cho_duyet) |
 
 ## Lưu ý
 
-Báo cáo này là phản hồi nghề nghiệp, không dùng để xếp hạng.
+Báo cáo này là phản hồi nghề nghiệp dựa trên số liệu thao tác, không dùng để xếp hạng thành viên.
