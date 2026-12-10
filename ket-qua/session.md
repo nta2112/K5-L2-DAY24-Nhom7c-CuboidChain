@@ -21,7 +21,7 @@
 | Phần việc | 6 Frame được giao | Task ID CVAT | Tác giả (Lượt 1) | K1 (Lượt 2) | K2 (Lượt 3) |
 | --- | --- | --- | --- | --- | --- |
 | L1 | `s02f06 s01f47 s03f43 s04f37 s04f27 s04f05` | `#20` (`D14-DAY24-NHOM7C-L1-A`) | An | Phong | VietAnh |
-| L2 | `s01f07 s03f47 s01f17 s02f15 s05f14 s01f01` | `[ID máy Phong]` | Phong | VietAnh | DuyAnh |
+| L2 | `s01f07 s03f47 s01f17 s02f15 s05f14 s01f01` | `#45` (`D14-DAY24-NHOM7C-L2-A`) | Phong | VietAnh | DuyAnh |
 | L3 | `s05f38 s04f01 s03f57 s02f47 s03f05 s02f08` | `[ID máy VietAnh]` | VietAnh | DuyAnh | An |
 | L4 | `s03f34 s05f32 s05f13 s02f14 s04f02 s01f40` | `[ID máy DuyAnh]` | DuyAnh | An | Phong |
 
