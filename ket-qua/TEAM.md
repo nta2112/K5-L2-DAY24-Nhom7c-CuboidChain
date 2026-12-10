@@ -1,4 +1,4 @@
-# TEAM · Day 24
+# TEAM - Day 24
 
 - Mã nhóm: Nhom7c
 - Lớp: K5-L2
@@ -23,7 +23,7 @@ Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở v
 
 | Thành viên | Một việc đã làm (vòng 1) | Một thay đổi sẽ thử ở vòng 2 |
 | --- | --- | --- |
-| An | _(điền sau vòng 1)_ | _(điền sau vòng 1)_ |
-| Phong | _(điền sau vòng 1)_ | _(điền sau vòng 1)_ |
-| VietAnh | _(điền sau vòng 1)_ | _(điền sau vòng 1)_ |
-| DuyAnh | _(điền sau vòng 1)_ | _(điền sau vòng 1)_ |
+| An | Gán và tự kiểm L1 (từ 174 còn 79 hộp), viết checks.py 8 luật (recall vòng 1 đạt 71,4% trên L1) | Chạy cổng QC checks.py trước khi lưu và rà lại kích thước Bảng 4.3, thuộc tính occluded cho mọi xe |
+| Phong | (điền sau vòng 1) | (điền sau vòng 1) |
+| VietAnh | (điền sau vòng 1) | (điền sau vòng 1) |
+| DuyAnh | (điền sau vòng 1) | (điền sau vòng 1) |

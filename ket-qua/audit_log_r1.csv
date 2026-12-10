@@ -1,0 +1,15 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s04f37,15096,Cyclist,An,An,2,E2,chinh,co,T,"Day hop lo lung +0.40m (z_bot=-1.57, ground=-1.97); da ha z xuong -1.17 (tu kiem K1 theo phe duyet GV)"
+1,L1,s04f37,15096,Cyclist,An,An,2,E3,chinh,co,T,Chieu dai l=0.75m nho hon nguong Cyclist [1.6;3.5]m va 62 diem tran ngoai; da noi l=1.85m
+1,L1,s04f37,15095,Bus,An,An,2,E4,chinh,co,T,"Xe dai 6.40m cao 2.39m khong dat nguong Bus (l>=10m, h>=3m); doi lop sang Truck"
+1,L1,s04f37,15095,Bus,An,An,2,E3,chinh,co,T,"Kich thuoc w=3.11m, h=2.39m chua khop cum diem Truck (z_top=+0.91m); chinh w=2.55m, h=2.73m"
+1,L1,s02f06,14998,Car,An,An,2,E8,nhe,co,PL,"Vung trong doc than 3.21/3.61m (>80% bi che khuat, 27 diem); bat occluded=1"
+1,L1,s04f05,15042,Car,An,An,2,E8,nhe,co,PL,"Vung trong doc than 2.22/3.68m (>60% bi che khuat, 47 diem); bat occluded=1"
+1,L1,s04f05,15051,Car,An,An,2,E8,nhe,co,PL,"Vung trong doc than 2.49/3.66m (>68% bi che khuat, 31 diem); bat occluded=1"
+1,L1,s04f05,15047,Car,An,An,3,E3,chinh,co,PL,"Chieu dai 3.47m va rong 1.67m duoi nguong Car [3.8;5.3]x[1.7;2.1]m; chinh l=3.85m, w=1.75m (tu kiem K2)"
+1,L1,s04f05,15047,Car,An,An,3,E8,nhe,co,PL,"Mat ngang bi che khuat lon (gv=1.49m, 47 diem); bat occluded=1"
+1,L1,s04f05,15043,Car,An,An,3,E7,chinh,co,T,20 diem tran ngoai mep sau -u (ext_u=[-2.26;+1.98]m); dich tam -0.14m doc truc xe va noi l=4.40m
+1,L1,s02f06,15002,Car,An,An,3,E8,nhe,co,PL,"Vung trong be ngang 1.38/1.72m (~80% bi che khuat, 34 diem); bat occluded=1"
+1,L1,s03f43,15019,Car,An,An,3,E8,nhe,co,PL,"Vung trong doc than 1.51/4.31m (>35% bi che khuat, 35 diem); bat occluded=1"
+1,L1,s04f37,15089,Car,An,An,3,E8,nhe,co,PL,"Vung trong 2.01/3.76m va gv=1.51m (>50% bi che khuat, 58 diem); bat occluded=1"
+1,L1,s03f43,15021,Car,An,An,3,E3,chinh,co,PL,Chieu rong w=1.56m duoi nguong toi thieu Car 1.70m; chinh w=1.72m

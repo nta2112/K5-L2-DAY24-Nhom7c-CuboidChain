@@ -1,0 +1,16 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "An",
+      "ma_loi": "E3",
+      "so_loi": 2
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "VietAnh",
+      "ma_loi": "E3",
+      "so_loi": 2
+    }
+  ]
+}

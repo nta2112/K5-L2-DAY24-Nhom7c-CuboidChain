@@ -1,11 +1,12 @@
 """Flag cuboids for review using a local VF point cloud and a snapshot CSV.
 
-Nhom7c (K5-L2) · Day 24 · Script Lead: An
-Contains 3 starter rules (R_DAY, R_SIZE, R_PTS) + 4 custom rules:
-  - R_OVERLAP      (E6): hai hop chong lan BEV-IoU > 0.30 (hop trung)
+Nhom7c (K5-L2), Day 24, Script Lead: An.
+3 starter rules (R_DAY, R_SIZE, R_PTS) + 5 custom rules:
+  - R_OVERLAP (E6): hai hop chong lan BEV-IoU > 0.30 (hop trung)
   - R_GROUND_GHOST (E6): hop ma trung mat dat (rat it diem noi tren mat duong)
-  - R_YAW_PCA      (E1): huong yaw lech > 30 do so voi truc chinh cum diem LiDAR
-  - R_CENTER_OFFSET(E7): hop lech tam (mot dau trong va diem vat the tran ra ngoai dau kia)
+  - R_YAW_PCA (E1): huong yaw lech > 30 do so voi truc chinh cum diem LiDAR
+  - R_CENTER_OFFSET (E7): hop lech tam (mot dau trong va diem vat the tran ra ngoai dau kia)
+  - R_OCCLUDED (E8): xe bi che khuat lon (>30% chieu dai hoac >65% be rong khong co diem) nhung occluded=0
 """
 
 import argparse
@@ -80,9 +81,7 @@ class Context:
                 and math.hypot(other["x"] - box["x"], other["y"] - box["y"]) <= radius]
 
 
-# ---------------------------------------------------------------------------
 # Geometry helpers for custom rules
-# ---------------------------------------------------------------------------
 
 def _bev_corners(box):
     c, s = math.cos(box["yaw"]), math.sin(box["yaw"])
@@ -149,9 +148,7 @@ def bev_iou(box_a, box_b):
     return inter / union if union > 0.0 else 0.0
 
 
-# ---------------------------------------------------------------------------
 # Starter rules (3)
-# ---------------------------------------------------------------------------
 
 def rule_day(box, ctx):
     ground = ctx.ground_z(box)
@@ -170,9 +167,7 @@ def rule_pts(box, ctx):
     return ["E6"] if len(ctx.points_in_box(box)) < 5 else []
 
 
-# ---------------------------------------------------------------------------
-# Custom rules — Nhom7c (4 rules -> total 7 rules >= 6 required)
-# ---------------------------------------------------------------------------
+# Custom rules - Nhom7c (5 rules, tong 8 luat)
 
 def rule_overlap(box, ctx):
     """E6: Hai hop chong lan nhau qua 0.30 BEV-IoU (hop trung tu pre-label/sua nham)."""
@@ -247,7 +242,7 @@ def rule_yaw_pca(box, ctx):
 
 
 def rule_center_offset(box, ctx):
-    """E7: Tam hop bi lech — mot phia hop rong >= 0.35 m trong khi diem vat the tran ra phia doi dien."""
+    """E7: Tam hop bi lech (mot phia hop rong >= 0.35 m va diem vat the tran ra phia doi dien)."""
     u_all, v_all = ctx.signed_footprint(box)
     z_all = ctx.points[:, 2]
     ground = ctx.ground_z(box)
@@ -299,9 +294,29 @@ def rule_center_offset(box, ctx):
     return []
 
 
-# ---------------------------------------------------------------------------
-# IO and CLI (compatible with scripts/script_eval.py & scripts/bev_viz.py)
-# ---------------------------------------------------------------------------
+def rule_occluded(box, ctx):
+    """E8: Xe (Car/Truck/Bus) bi che khuat lon tren LiDAR nhung chua bat occluded=1."""
+    if box["occluded"] or box["cls"] not in {"Car", "Truck", "Bus"}:
+        return []
+    u_all, v_all = ctx.signed_footprint(box)
+    z_all = ctx.points[:, 2]
+    ground = ctx.ground_z(box)
+    z_low = (ground + 0.25) if ground is not None else (box["z"] - box["h"] / 2 + 0.25)
+    z_high = box["z"] + box["h"] / 2
+    hl, hw = box["l"] / 2.0, box["w"] / 2.0
+    in_mask = (z_all > z_low) & (z_all <= z_high) & (abs(u_all) <= hl) & (abs(v_all) <= hw)
+    n_pts = int(np.count_nonzero(in_mask))
+    if not (5 <= n_pts <= 150):
+        return []
+    u_in, v_in = u_all[in_mask], v_all[in_mask]
+    gap_u = max(hl - float(u_in.max()), float(u_in.min()) + hl)
+    gap_v = max(hw - float(v_in.max()), float(v_in.min()) + hw)
+    if (gap_u / box["l"]) > 0.30 or (gap_v / box["w"]) > 0.65:
+        return ["E8"]
+    return []
+
+
+# IO and CLI (tuong thich scripts/script_eval.py va scripts/bev_viz.py)
 
 def load_snapshot(path):
     boxes = {}

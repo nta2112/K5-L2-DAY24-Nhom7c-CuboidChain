@@ -1,0 +1,6 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f47,14967,Car,An,An,2,E8,nhe,co,PL,"Cong QC R_OCCLUDED gan co: vung trong doc than 1.26/3.97m (>31% bi che khuat, 133 diem); bat occluded=1",co
+2,L1,s04f05,15049,Car,An,An,2,E8,nhe,co,PL,Cong QC R_OCCLUDED gan co: vung trong be ngang 1.33/1.81m (73.0% bi che khuat; 51 diem noi); bat occluded=1,co
+2,L1,s04f05,15042,Car,An,An,2,E3,chinh,co,T,"Xe xa 34.3m co l=3.68m, w=1.62m duoi nguong Bang 4.3 Car [3.8;5.3]x[1.7;2.1]m; chinh l=3.82m, w=1.72m",khong
+2,L1,s04f05,15051,Car,An,An,3,E3,chinh,co,T,"Xe xa 40.3m co l=3.66m, w=1.56m duoi nguong Bang 4.3 Car; K1 bo lot, K2 chinh l=3.82m, w=1.72m",khong
+2,L1,s02f06,15002,Car,An,An,3,E3,chinh,co,PL,Xe xa 36.6m co l=3.79m sat duoi nguong toi thieu Car 3.80m; K2 chinh l=3.82m,khong
