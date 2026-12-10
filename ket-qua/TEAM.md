@@ -25,5 +25,5 @@ Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở v
 | --- | --- | --- |
 | An | Gán và tự kiểm L1 (từ 174 còn 79 hộp), viết checks.py 8 luật (recall vòng 1 đạt 71,4% trên L1) | Chạy cổng QC checks.py trước khi lưu và rà lại kích thước Bảng 4.3, thuộc tính occluded cho mọi xe |
 | Phong | (điền sau vòng 1) | (điền sau vòng 1) |
-| VietAnh | (điền sau vòng 1) | (điền sau vòng 1) |
+| VietAnh | Gán và sửa L3 ở lượt T trên task #41 (từ 187 pre-label còn 102 hộp, cờ checks.py giảm từ 152 xuống 63); viết gom_audit.py để gom nhật ký và sinh bảng cho member_report | Sửa hết frame s04f01 (còn 13/14 cờ), hạ đáy sát ground_z cho các hộp E2 và bật occluded cho xe bị che (E8) trước khi chuyển lượt |
 | DuyAnh | (điền sau vòng 1) | (điền sau vòng 1) |
